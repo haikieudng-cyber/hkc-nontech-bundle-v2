@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Planner"
+  short_description: "Biến ý tưởng thành kế hoạch MVP theo phase rõ ràng."
+  default_prompt: "Giúp tôi lên kế hoạch sản phẩm để bắt đầu triển khai."

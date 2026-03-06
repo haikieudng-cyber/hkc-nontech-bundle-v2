@@ -1,0 +1,4 @@
+interface:
+  display_name: "Progress Recap"
+  short_description: "Tóm tắt tiến độ rõ ràng từ trạng thái hiện tại."
+  default_prompt: "Tóm tắt giúp tôi đã xong gì, còn gì đang dở."

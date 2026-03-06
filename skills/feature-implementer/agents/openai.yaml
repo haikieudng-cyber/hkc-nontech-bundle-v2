@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feature Implementer"
+  short_description: "Triển khai tính năng đúng phạm vi, hạn chế rủi ro."
+  default_prompt: "Làm tiếp tính năng này giúp tôi, chỉ sửa phần liên quan."

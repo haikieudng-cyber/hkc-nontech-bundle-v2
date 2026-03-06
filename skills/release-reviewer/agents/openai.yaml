@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Reviewer"
+  short_description: "Đánh giá sẵn sàng release trước khi dùng rộng."
+  default_prompt: "Review giúp tôi bản này đã sẵn sàng để dùng thật chưa."

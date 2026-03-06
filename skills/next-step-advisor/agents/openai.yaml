@@ -1,0 +1,4 @@
+interface:
+  display_name: "Next Step Advisor"
+  short_description: "Gợi ý bước tiếp theo ưu tiên cao nhất."
+  default_prompt: "Dự án này giờ nên làm gì tiếp theo trước?"

@@ -1,0 +1,15 @@
+{
+  "working_on": {
+    "feature": "",
+    "current_plan_path": "",
+    "current_phase": "",
+    "task": "",
+    "status": ""
+  },
+  "routing": {
+    "last_intent": "",
+    "last_skill": ""
+  },
+  "notes": [],
+  "skipped_checks": []
+}

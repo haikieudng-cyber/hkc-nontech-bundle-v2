@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Fixer"
+  short_description: "Tìm nguyên nhân gốc và sửa lỗi đúng trọng tâm."
+  default_prompt: "Phần này bị lỗi, giúp tôi tìm nguyên nhân và sửa đúng chỗ."

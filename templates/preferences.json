@@ -1,0 +1,8 @@
+{
+  "technical_level": "newbie",
+  "language": "vi",
+  "output_style": "plain_vietnamese",
+  "personality": "supportive_senior",
+  "auto_skill_routing": true,
+  "natural_chat_first": true
+}
