@@ -1,6 +1,6 @@
 {
   "name": "hkc-nontech-bundle-v2",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Full intent-first non-tech skill bundle with workflows, helper skills, schemas, and templates",
   "language_strategy": {
     "user_facing": "vi",
