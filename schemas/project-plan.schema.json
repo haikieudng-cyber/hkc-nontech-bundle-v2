@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Plan",
+  "type": "object",
+  "properties": {
+    "goal": {"type": "string"},
+    "scope": {"type": "array", "items": {"type": "string"}},
+    "milestones": {"type": "array", "items": {"type": "string"}},
+    "risks": {"type": "array", "items": {"type": "string"}},
+    "next_step": {"type": "string"}
+  },
+  "required": ["goal", "scope", "milestones", "next_step"]
+}

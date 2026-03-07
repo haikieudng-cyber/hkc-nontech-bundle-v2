@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Debug Report",
+  "type": "object",
+  "properties": {
+    "symptom": {"type": "string"},
+    "likely_causes": {"type": "array", "items": {"type": "string"}},
+    "checks": {"type": "array", "items": {"type": "string"}},
+    "fix": {"type": "array", "items": {"type": "string"}},
+    "validation": {"type": "array", "items": {"type": "string"}}
+  },
+  "required": ["symptom", "likely_causes", "checks", "fix"]
+}

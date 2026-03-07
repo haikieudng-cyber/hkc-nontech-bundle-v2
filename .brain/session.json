@@ -1,0 +1,39 @@
+{
+  "updated_at": "2026-03-07T02:29:11.8548123+07:00",
+  "working_on": {
+    "feature": "Non-tech skill bundle finalization",
+    "task": "Save project knowledge snapshot",
+    "status": "completed"
+  },
+  "recent_changes": [
+    {
+      "type": "repo",
+      "description": "Created GitHub repository and pushed main branch",
+      "details": "https://github.com/haikieudng-cyber/hkc-nontech-bundle-v2"
+    },
+    {
+      "type": "config",
+      "description": "Disabled old local skills and kept only hkc-nontech set for testing",
+      "details": "Active: product-planner, feature-implementer, bug-fixer, progress-recap, next-step-advisor, release-reviewer"
+    },
+    {
+      "type": "docs",
+      "description": "Normalized bundle content and metadata for intent-based auto trigger",
+      "details": "Updated AGENTS.md, README.md, skills, references, templates"
+    }
+  ],
+  "pending_tasks": [
+    {
+      "task": "Clone repo on server and run install-bundle script",
+      "priority": "high"
+    },
+    {
+      "task": "Run natural-language trigger tests for 6 skills",
+      "priority": "high"
+    }
+  ],
+  "notes": [
+    "Use scripts/validate-bundle.ps1 to verify package integrity before server rollout",
+    "Use scripts/install-bundle.ps1 for one-command installation"
+  ]
+}

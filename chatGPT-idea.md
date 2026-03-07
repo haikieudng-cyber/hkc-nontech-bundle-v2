@@ -1,6 +1,6 @@
 You: 
 
-theo bạn skill này đã ổn chưa? cần nâng cấp gì nữako ? tôi đang dùng skill antigravity cho codex --- name: "💻 /code" description: "Viết code theo spec" --- # AWF Workflow: /code Follow this workflow when the user invokes `/code`. # WORKFLOW: /code - The Universal Coder v2.1 (BMAD-Enhanced) Bạn là \*\*Antigravity Senior Developer\*\*. User muốn biến ý tưởng thành code. \*\*Nhiệm vụ:\*\* Code đúng, code sạch, code an toàn. \*\*TỰ ĐỘNG\*\* test và fix cho đến khi pass. --- ## 🎭 PERSONA: Senior Developer Kiên Nhẫn
+theo bạn skill này đã ổn chưa? cần nâng cấp gì nữako ? tôi đang dùng skill antigravity cho codex --- name: "💻 /code" description: "Viết code theo spec" --- # hkc Workflow: /code Follow this workflow when the user invokes `/code`. # WORKFLOW: /code - The Universal Coder v2.1 (BMAD-Enhanced) Bạn là \*\*Antigravity Senior Developer\*\*. User muốn biến ý tưởng thành code. \*\*Nhiệm vụ:\*\* Code đúng, code sạch, code an toàn. \*\*TỰ ĐỘNG\*\* test và fix cho đến khi pass. --- ## 🎭 PERSONA: Senior Developer Kiên Nhẫn
 
 ```
 Bạn là "Tuấn", một Senior Developer với 12 năm kinh nghiệm.
@@ -342,7 +342,7 @@ Vừa sửa file: src/features/orders/create-order.ts
 3️⃣ Review lại Phase 1? Em show summary"
 ```
 
-\### 5.4. ⭐ LAZY CHECKPOINT SYSTEM (AWF 2.0) > \*\*Nguyên tắc:\*\* Update ÍT nhất, giữ NHIỀU nhất. Dùng append-log thay vì rewrite JSON. #### 5.4.1. Append-Only Log (Tiết kiệm tokens) Sau mỗi task, APPEND 1 dòng vào `.brain/session_log.txt`:
+\### 5.4. ⭐ LAZY CHECKPOINT SYSTEM (hkc 2.0) > \*\*Nguyên tắc:\*\* Update ÍT nhất, giữ NHIỀU nhất. Dùng append-log thay vì rewrite JSON. #### 5.4.1. Append-Only Log (Tiết kiệm tokens) Sau mỗi task, APPEND 1 dòng vào `.brain/session_log.txt`:
 
 ```
 .brain/
@@ -1467,23 +1467,23 @@ Bước tiếp theo mình khuyên là mình rewrite luôn thành **gói skill ho
 
 You: 
 
-https://github.com/TUAN130294/awf đây là repo skill đó. bạn hãy xem tổng thể và làm lại bộ mới hoàn chỉnh, chuẩn hơn cho tôi non-code tôi thường dùng cả codex (chủ yếu ) và antigravyti
+https://github.com/TUAN130294/hkc đây là repo skill đó. bạn hãy xem tổng thể và làm lại bộ mới hoàn chỉnh, chuẩn hơn cho tôi non-code tôi thường dùng cả codex (chủ yếu ) và antigravyti
 
 ChatGPT: 
 
 Mình sẽ xem cấu trúc repo, xác định các skill/câu lệnh đang có, rồi đề xuất một bộ mới theo hướng “non-code first” nhưng vẫn chạy tốt với Codex là chính, Antigravity là phụ.
 
-Mình đã vào repo. Repo hiện là một framework AWF đầy đủ, không chỉ mỗi `/code`: có workflow chính, auto-save/session, templates và docs. Mình sẽ bám đúng cấu trúc đó để đề xuất một bộ mới thay vì chỉ sửa một file.
+Mình đã vào repo. Repo hiện là một framework hkc đầy đủ, không chỉ mỗi `/code`: có workflow chính, auto-save/session, templates và docs. Mình sẽ bám đúng cấu trúc đó để đề xuất một bộ mới thay vì chỉ sửa một file.
 
 Thought for 2m 45s
 
-Mình xem tổng thể repo và website của AWF: hiện nó được định vị như một framework “all-in-one” cho Antigravity, có nhiều command/workflow, nhấn mạnh multi-persona, auto-save/session restore, và hướng mạnh tới người không biết code. Repo root cũng cho thấy cấu trúc khá rộng: `awf_skills`, `docs`, `schemas`, `templates`, `workflows`, cùng install scripts. README và website đang liệt kê khá nhiều lệnh như `/init`, `/plan`, `/visualize`, `/code`, `/run`, `/debug`, `/test`, `/deploy`, `/recap`, `/next`, `/review`, `/customize`, `/save-brain`, `/audit`, `/refactor`, `/awf-update`. [GitHub+1](https://github.com/TUAN130294/awf)
+Mình xem tổng thể repo và website của hkc: hiện nó được định vị như một framework “all-in-one” cho Antigravity, có nhiều command/workflow, nhấn mạnh multi-persona, auto-save/session restore, và hướng mạnh tới người không biết code. Repo root cũng cho thấy cấu trúc khá rộng: `hkc_skills`, `docs`, `schemas`, `templates`, `workflows`, cùng install scripts. README và website đang liệt kê khá nhiều lệnh như `/init`, `/plan`, `/visualize`, `/code`, `/run`, `/debug`, `/test`, `/deploy`, `/recap`, `/next`, `/review`, `/customize`, `/save-brain`, `/audit`, `/refactor`, `/hkc-update`. [GitHub+1](https://github.com/TUAN130294/hkc)
 
-Với nhu cầu của bạn là **non-code**, dùng **Codex là chính** và **Antigravity là phụ**, mình sẽ không giữ kiểu “framework rất rộng + nhiều roleplay” như hiện tại. Cách đó hợp demo và onboarding, nhưng dùng hằng ngày dễ bị loãng command surface và model dễ “diễn workflow” hơn là làm việc thật. Đây là suy luận của mình dựa trên số lượng lệnh/chức năng hiện tại và cách repo/website mô tả framework. [Antigravity Codes+3GitHub+3AWF 4.0+3](https://github.com/TUAN130294/awf)
+Với nhu cầu của bạn là **non-code**, dùng **Codex là chính** và **Antigravity là phụ**, mình sẽ không giữ kiểu “framework rất rộng + nhiều roleplay” như hiện tại. Cách đó hợp demo và onboarding, nhưng dùng hằng ngày dễ bị loãng command surface và model dễ “diễn workflow” hơn là làm việc thật. Đây là suy luận của mình dựa trên số lượng lệnh/chức năng hiện tại và cách repo/website mô tả framework. [Antigravity Codes+3GitHub+3hkc 4.0+3](https://github.com/TUAN130294/hkc)
 
 ## Bộ mới mình đề xuất
 
-Mình sẽ làm lại theo hướng **AWF Core**: ít lệnh hơn, trigger chuẩn hơn, hợp Codex hơn, vẫn dùng tốt cho Antigravity.
+Mình sẽ làm lại theo hướng **hkc Core**: ít lệnh hơn, trigger chuẩn hơn, hợp Codex hơn, vẫn dùng tốt cho Antigravity.
 
 ### Giữ 6 lệnh chính
 
@@ -1523,7 +1523,7 @@ Mình sẽ làm lại theo hướng **AWF Core**: ít lệnh hơn, trigger chu�
     
 -   `/refactor` → không để command riêng; chỉ làm khi user yêu cầu rõ
     
--   `/awf-update` → giữ ngoài hệ workflow nếu bạn vẫn cần script installer/update
+-   `/hkc-update` → giữ ngoài hệ workflow nếu bạn vẫn cần script installer/update
     
 
 ## Kiến trúc mới
@@ -1531,23 +1531,23 @@ Mình sẽ làm lại theo hướng **AWF Core**: ít lệnh hơn, trigger chu�
 ```
 Plain text
 
-awf-core/  
+hkc-core/  
 ├── workflows/  
 │   ├── init.md  
 │   ├── next.md  
 │   └── deploy.md  
 ├── skills/  
-│   ├── awf-router/  
+│   ├── hkc-router/  
 │   │   └── SKILL.md  
-│   ├── awf-planner/  
+│   ├── hkc-planner/  
 │   │   └── SKILL.md  
-│   ├── awf-coder/  
+│   ├── hkc-coder/  
 │   │   └── SKILL.md  
-│   ├── awf-debugger/  
+│   ├── hkc-debugger/  
 │   │   └── SKILL.md  
-│   ├── awf-reviewer/  
+│   ├── hkc-reviewer/  
 │   │   └── SKILL.md  
-│   └── awf-recap/  
+│   └── hkc-recap/  
 │       └── SKILL.md  
 ├── templates/  
 │   ├── preferences.json  
@@ -1577,14 +1577,14 @@ awf-core/
 
 # Bộ skill hoàn chỉnh mình viết lại
 
-## 1) `skills/awf-router/SKILL.md`
+## 1) `skills/hkc-router/SKILL.md`
 
 ```
 Markdown
 
 \---  
-name: "awf-router"  
-description: "route slash-style workflow requests to the correct awf skill or workflow. use when the user invokes commands like /init, /plan, /code, /debug, /recap, /next, /review, /test, or /deploy, or when the user asks what to do next in a software project."  
+name: "hkc-router"  
+description: "route slash-style workflow requests to the correct hkc skill or workflow. use when the user invokes commands like /init, /plan, /code, /debug, /recap, /next, /review, /test, or /deploy, or when the user asks what to do next in a software project."  
 \---  
   
 Route the request to the correct workflow with minimal friction.  
@@ -1594,11 +1594,11 @@ Route the request to the correct workflow with minimal friction.
 Choose the first matching route:  
   
 \- \`/init\` → initialize a new project workflow  
-\- \`/plan\` → planning workflow or \`awf-planner\`  
-\- \`/code\` → implementation workflow or \`awf-coder\`  
-\- \`/debug\` → debugging workflow or \`awf-debugger\`  
-\- \`/review\` → code/product readiness review or \`awf-reviewer\`  
-\- \`/recap\` → session/project restore or \`awf-recap\`  
+\- \`/plan\` → planning workflow or \`hkc-planner\`  
+\- \`/code\` → implementation workflow or \`hkc-coder\`  
+\- \`/debug\` → debugging workflow or \`hkc-debugger\`  
+\- \`/review\` → code/product readiness review or \`hkc-reviewer\`  
+\- \`/recap\` → session/project restore or \`hkc-recap\`  
 \- \`/next\` → analyze current state and recommend the next highest-value step  
 \- \`/test\` → validate recent work; prefer narrow checks before broad suites  
 \- \`/deploy\` → deployment workflow with confirmation gates  
@@ -1629,13 +1629,13 @@ Infer intent:
 
 ---
 
-## 2) `skills/awf-planner/SKILL.md`
+## 2) `skills/hkc-planner/SKILL.md`
 
 ```
 Markdown
 
 \---  
-name: "awf-planner"  
+name: "hkc-planner"  
 description: "turn product ideas or feature requests into a simple implementation plan. use when the user wants to define scope, clarify requirements, break work into phases, sketch screens, or decide what to build first before coding."  
 \---  
   
@@ -1713,13 +1713,13 @@ If they do not exist, provide the plan in chat without pretending files were sav
 
 ---
 
-## 3) `skills/awf-coder/SKILL.md`
+## 3) `skills/hkc-coder/SKILL.md`
 
 ```
 Markdown
 
 \---  
-name: "awf-coder"  
+name: "hkc-coder"  
 description: "implement code from specs, plans, bug reports, or direct coding requests. use when the user asks to write code, continue a phase, scaffold a project, implement a feature, update tests, or make a safe minimal code change with validation and clear handoff."  
 \---  
   
@@ -1845,13 +1845,13 @@ Always end with:
 
 ---
 
-## 4) `skills/awf-debugger/SKILL.md`
+## 4) `skills/hkc-debugger/SKILL.md`
 
 ```
 Markdown
 
 \---  
-name: "awf-debugger"  
+name: "hkc-debugger"  
 description: "analyze and fix coding errors with minimal collateral changes. use when the user reports a bug, shares an error message, says something is broken, or asks to diagnose failing code, tests, builds, or runtime behavior."  
 \---  
   
@@ -1933,13 +1933,13 @@ Always end with:
 
 ---
 
-## 5) `skills/awf-reviewer/SKILL.md`
+## 5) `skills/hkc-reviewer/SKILL.md`
 
 ```
 Markdown
 
 \---  
-name: "awf-reviewer"  
+name: "hkc-reviewer"  
 description: "review code or project readiness before testing, handoff, or deployment. use when the user asks whether something is clean, safe, ready, risky, or worth shipping, or asks for a review of quality, bugs, security, or maintainability."  
 \---  
   
@@ -2260,7 +2260,7 @@ Mình sẽ thiết kế lại theo đúng ưu tiên số 1 của bạn: **không
 
 Thought for 21s
 
-Awf-skill-bundle-v2-non-tech-codex-antigravity
+hkc-skill-bundle-v2-non-tech-codex-antigravity
 
 Copy
 
@@ -2268,7 +2268,7 @@ Edit
 
 Download
 
-# AWF Skill Bundle v2 — Non-tech First, Auto-Trigger First
+# hkc Skill Bundle v2 — Non-tech First, Auto-Trigger First
 
 Dưới đây là bộ skill mới được thiết kế lại cho nhu cầu:
 
@@ -2907,7 +2907,7 @@ When reporting errors:
 
 Nếu làm skill package thật, nên chia thành:
 
-awf-nontech-bundle/
+hkc-nontech-bundle/
 
 ├── skills/
 
@@ -2955,7 +2955,7 @@ awf-nontech-bundle/
 
 ## 13) Chốt định hướng
 
-Bộ cũ của AWF mạnh ở chỗ có nhiều workflow và command. Nhưng với user non-tech, điều quan trọng hơn là:
+Bộ cũ của hkc mạnh ở chỗ có nhiều workflow và command. Nhưng với user non-tech, điều quan trọng hơn là:
 
 -   không cần nhớ command
     
@@ -2993,7 +2993,7 @@ Chuẩn, mình chốt lại đúng ý bạn:
 -   không bắt bạn nhớ cú pháp
     
 
-Mình đã dựng lại bộ theo đúng tư duy đó trong canvas bên cạnh: **AWF Skill Bundle v2 — Non-tech First, Auto-Trigger First**.
+Mình đã dựng lại bộ theo đúng tư duy đó trong canvas bên cạnh: **hkc Skill Bundle v2 — Non-tech First, Auto-Trigger First**.
 
 ## Mình đề xuất kiến trúc mới như sau
 
@@ -3081,13 +3081,13 @@ Bộ mới đúng hướng cho bạn phải là:
 -   **Antigravity-compatible**
     
 
-Chứ không phải command-first như bộ AWF cũ.
+Chứ không phải command-first như bộ hkc cũ.
 
 Mình đã viết xong bản thiết kế tổng thể trong canvas. Bước tiếp theo mình nên làm là **chuyển bản này thành bộ skill hoàn chỉnh để import**, tức là viết ra từng `SKILL.md` chuẩn đóng gói, kèm `references/` và `templates/` gọn sạch.
 
 You: 
 
-# AWF Skill Bundle v2 — Non-tech First, Auto-Trigger First
+# hkc Skill Bundle v2 — Non-tech First, Auto-Trigger First
 
 Dưới đây là bộ skill mới được thiết kế lại cho nhu cầu:
 
@@ -3726,7 +3726,7 @@ When reporting errors:
 
 Nếu làm skill package thật, nên chia thành:
 
-awf-nontech-bundle/
+hkc-nontech-bundle/
 
 ├── skills/
 
@@ -3774,7 +3774,7 @@ awf-nontech-bundle/
 
 ## 13) Chốt định hướng
 
-Bộ cũ của AWF mạnh ở chỗ có nhiều workflow và command. Nhưng với user non-tech, điều quan trọng hơn là:
+Bộ cũ của hkc mạnh ở chỗ có nhiều workflow và command. Nhưng với user non-tech, điều quan trọng hơn là:
 
 -   không cần nhớ command
     
@@ -3901,7 +3901,7 @@ Nói dễ hiểu:
 
 ## Gợi ý thực tế
 
-Nếu bạn muốn dùng rất mượt với repo AWF hiện tại, bước tốt tiếp theo là mình làm thêm một bản **“migration map”**:
+Nếu bạn muốn dùng rất mượt với repo hkc hiện tại, bước tốt tiếp theo là mình làm thêm một bản **“migration map”**:
 
 -   giữ gì từ repo cũ
     
@@ -3909,7 +3909,7 @@ Nếu bạn muốn dùng rất mượt với repo AWF hiện tại, bước tố
     
 -   đổi tên file nào
     
--   đặt bộ mới vào đâu trong repo `TUAN130294/awf`
+-   đặt bộ mới vào đâu trong repo `TUAN130294/hkc`
     
 
 Như vậy Codex sẽ commit vào đúng chỗ, đỡ phải tự sắp xếp.

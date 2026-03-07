@@ -1,30 +1,41 @@
-# HKC Non-Tech Skill Bundle v2
+# HKC Non-Tech Bundle v2.1
 
-Bộ skill này tối ưu cho người dùng non-tech, ưu tiên chat tự nhiên thay vì gõ slash command.
+Bộ skill intent-first + workflow đầy đủ cho Codex và Antigravity.
+User không cần gõ slash command — chat tự nhiên bằng tiếng Việt, AI tự nhận diện ý định.
 
-## Mục tiêu
-- Tự động map ý định từ câu chat sang skill phù hợp.
-- Dùng được với Codex và Antigravity trong cùng một bộ file.
-- Giao tiếp rõ ràng bằng tiếng Việt có dấu, dễ hành động.
+## Thành phần
 
-## Cấu trúc
-- `AGENTS.md`: quy tắc route intent cấp repo.
-- `skills/`: 6 skill chính.
-- `references/`: policy, cụm từ non-tech, mẫu handoff.
-- `templates/`: mẫu `plan`, `session`, `preferences`.
-- `scripts/`: script cài đặt + script kiểm tra bundle.
+| Thành phần | Số lượng | Thư mục |
+|------------|----------|---------|
+| Intent Skills | 6 | `skills/` |
+| Helper Skills | 7 | `skills/hkc-*` |
+| Workflows | 21 | `workflows/` |
+| Schemas | 2 | `schemas/` |
+| Templates | 5 | `templates/` |
+| References | 3 | `references/` |
+| Docs | 1 | `docs/` |
 
-## 6 skill chính
-1. `product-planner`
-2. `feature-implementer`
-3. `bug-fixer`
-4. `progress-recap`
-5. `next-step-advisor`
-6. `release-reviewer`
+## 6 Intent Skills (auto-trigger từ chat)
+1. `product-planner` — Lên kế hoạch sản phẩm
+2. `feature-implementer` — Triển khai tính năng
+3. `bug-fixer` — Sửa lỗi
+4. `progress-recap` — Tóm tắt tiến độ
+5. `next-step-advisor` — Gợi ý bước tiếp
+6. `release-reviewer` — Đánh giá release
 
-## Cài đặt nhanh vào repo khác (1 lệnh)
+## 7 Helper Skills (tự kích hoạt)
+1. `hkc-workflow-router` — Route chat sang workflow
+2. `hkc-session-restore` — Khôi phục context
+3. `hkc-auto-save` — Tự động lưu session
+4. `hkc-adaptive-language` — Điều chỉnh ngôn ngữ theo level
+5. `hkc-error-translator` — Dịch lỗi kỹ thuật
+6. `hkc-context-help` — Trợ giúp theo context
+7. `hkc-onboarding` — Hướng dẫn user mới
 
-Ví dụ chép bundle vào repo đích:
+## 21 Workflows
+`/init` → `/brainstorm` → `/plan` → `/design` → `/visualize` → `/code` → `/run` → `/debug` → `/test` → `/audit` → `/deploy` → `/refactor` → `/rollback` → `/next` → `/recap` → `/help` → `/customize` → `/save-brain` → `/review` → `/hkc-update` → `/cloudflare-tunnel`
+
+## Cài đặt nhanh vào repo khác
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\install-bundle.ps1 -TargetRepo "C:\du-an\my-repo" -Mode safe
@@ -40,8 +51,6 @@ Tùy chọn:
 powershell -ExecutionPolicy Bypass -File .\scripts\validate-bundle.ps1
 ```
 
-Nếu không có lỗi, bundle sẵn sàng commit và dùng.
-
 ## Cách test auto-trigger bằng chat tự nhiên
 - "Giúp tôi lên kế hoạch app đặt lịch."
 - "Làm tiếp phần thanh toán."
@@ -50,9 +59,9 @@ Nếu không có lỗi, bundle sẵn sàng commit và dùng.
 - "Giờ nên làm gì tiếp?"
 - "Bản này đã sẵn sàng dùng thật chưa?"
 
-## Lưu ý
-- Auto-trigger còn phụ thuộc vào hệ thống host agent.
-- Bundle này đã tối ưu trigger bằng:
-  - `description` trong từng skill,
-  - `AGENTS.md` định tuyến intent,
-  - policy output tiếng Việt rõ ràng.
+## Nguyên tắc ngôn ngữ
+- **User-facing**: tiếng Việt có dấu, dễ hiểu
+- **Technical core**: tiếng Anh cho Codex hiểu ổn định
+
+## Repo
+https://github.com/haikieudng-cyber/hkc-nontech-bundle-v2

@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "saved_at": "2026-03-07T02:29:11.8548123+07:00"
+  },
+  "project": {
+    "name": "hkc-nontech-bundle-v2",
+    "description": "Intent-first non-tech skill bundle for Codex and Antigravity",
+    "repo_url": "https://github.com/haikieudng-cyber/hkc-nontech-bundle-v2",
+    "status": "ready_for_server_test"
+  },
+  "skills": [
+    {
+      "name": "product-planner",
+      "purpose": "Plan product scope and phased roadmap from natural chat"
+    },
+    {
+      "name": "feature-implementer",
+      "purpose": "Implement requested features with minimal safe changes"
+    },
+    {
+      "name": "bug-fixer",
+      "purpose": "Diagnose and fix errors with focused scope"
+    },
+    {
+      "name": "progress-recap",
+      "purpose": "Summarize project progress in non-technical language"
+    },
+    {
+      "name": "next-step-advisor",
+      "purpose": "Recommend the highest-value next action"
+    },
+    {
+      "name": "release-reviewer",
+      "purpose": "Assess release readiness and risk"
+    }
+  ],
+  "references": [
+    "references/vietnamese-output-policy.md",
+    "references/nontech-phrases.md",
+    "references/handoff-examples.md"
+  ],
+  "templates": [
+    "templates/preferences.json",
+    "templates/session.json",
+    "templates/plan-template.md"
+  ],
+  "important_decisions": [
+    "Use intent-first routing via AGENTS.md instead of slash command workflow",
+    "Keep only 6 core non-tech skills for test mode",
+    "Ship helper scripts for validation and one-command installation"
+  ],
+  "latest_commit": {
+    "hash": "e0fa9cf",
+    "message": "feat: add hkc non-tech intent-first skill bundle"
+  }
+}

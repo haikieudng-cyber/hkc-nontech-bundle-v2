@@ -9,7 +9,10 @@ Không yêu cầu gõ slash command. Luôn map theo ngôn ngữ chat tự nhiên
 - Nếu mơ hồ ý định, chọn skill gần nhất và tiếp tục xử lý.
 - Không yêu cầu user phải nhớ hoặc gõ `/command`.
 
-## Bản đồ route skill
+---
+
+## Intent Skills — Tự động map từ chat tự nhiên
+
 - `skills/product-planner/SKILL.md`
   - Dùng khi user muốn lên ý tưởng, chốt phạm vi, chia phase, xác định MVP.
   - Câu thường gặp:
@@ -46,6 +49,62 @@ Không yêu cầu gõ slash command. Luôn map theo ngôn ngữ chat tự nhiên
     - "đã ổn chưa"
     - "đưa lên được chưa"
     - "có rủi ro gì không"
+
+---
+
+## Helper Skills — Tự động kích hoạt khi cần
+
+- `skills/hkc-workflow-router/SKILL.md`
+  - Tự route câu chat sang đúng workflow phù hợp.
+  - Kích hoạt khi intent không rõ ràng hoặc câu chat tự nhiên.
+- `skills/hkc-session-restore/SKILL.md`
+  - Khôi phục context đầu mỗi session.
+  - Kích hoạt tự động khi bắt đầu hội thoại mới.
+- `skills/hkc-auto-save/SKILL.md`
+  - Tự động lưu session khi workflow kết thúc hoặc user rời đi.
+  - Kích hoạt khi phát hiện context sắp hết hoặc end session.
+- `skills/hkc-adaptive-language/SKILL.md`
+  - Điều chỉnh ngôn ngữ theo trình độ user (newbie/basic/technical).
+  - Kích hoạt đầu session, đọc từ preferences.json.
+- `skills/hkc-error-translator/SKILL.md`
+  - Dịch lỗi kỹ thuật sang ngôn ngữ đời thường.
+  - Kích hoạt khi có lỗi trong /debug, /code, /test.
+- `skills/hkc-context-help/SKILL.md`
+  - Trợ giúp thông minh theo context hiện tại.
+  - Kích hoạt khi user hỏi "help", "là gì", "sao lại vậy".
+- `skills/hkc-onboarding/SKILL.md`
+  - Hướng dẫn user mới lần đầu dùng.
+  - Kích hoạt khi /init lần đầu hoặc khi chưa có preferences.json.
+
+---
+
+## Workflows — Dùng qua slash command hoặc chat tự nhiên
+
+| Command | Workflow | Mô tả |
+|---------|----------|-------|
+| `/init` | `workflows/init/` | Khởi tạo dự án mới |
+| `/brainstorm` | `workflows/brainstorm/` | Bàn ý tưởng, research |
+| `/plan` | `workflows/plan/` | Lên kế hoạch tính năng |
+| `/design` | `workflows/design/` | Thiết kế kỹ thuật |
+| `/visualize` | `workflows/visualize/` | Thiết kế UI/UX mockup |
+| `/code` | `workflows/code/` | Viết code |
+| `/run` | `workflows/run/` | Chạy ứng dụng |
+| `/debug` | `workflows/debug/` | Sửa lỗi |
+| `/test` | `workflows/test/` | Kiểm thử |
+| `/audit` | `workflows/audit/` | Kiểm tra bảo mật |
+| `/deploy` | `workflows/deploy/` | Deploy production |
+| `/refactor` | `workflows/refactor/` | Tái cấu trúc code |
+| `/rollback` | `workflows/rollback/` | Rollback deployment |
+| `/next` | `workflows/next/` | Gợi ý bước tiếp theo |
+| `/recap` | `workflows/recap/` | Khôi phục ngữ cảnh |
+| `/help` | `workflows/help/` | Trợ giúp |
+| `/customize` | `workflows/customize/` | Cá nhân hóa AI |
+| `/save-brain` | `workflows/save-brain/` | Lưu kiến thức |
+| `/review` | `workflows/review/` | Review code |
+| `/hkc-update` | `workflows/hkc-update/` | Cập nhật hkc |
+| `/cloudflare-tunnel` | `workflows/cloudflare-tunnel/` | Quản lý tunnel |
+
+---
 
 ## Thứ tự ưu tiên khi nhiều intent cùng lúc
 1. `bug-fixer` (nếu đang có lỗi)

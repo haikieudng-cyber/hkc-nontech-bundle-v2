@@ -1,0 +1,57 @@
+{
+  "name": "hkc-nontech-bundle-v2",
+  "version": "2.1.0",
+  "description": "Full intent-first non-tech skill bundle with workflows, helper skills, schemas, and templates",
+  "language_strategy": {
+    "user_facing": "vi",
+    "technical_core": "en"
+  },
+  "workflows": [
+    "init",
+    "brainstorm",
+    "plan",
+    "design",
+    "visualize",
+    "code",
+    "run",
+    "debug",
+    "test",
+    "audit",
+    "deploy",
+    "refactor",
+    "rollback",
+    "next",
+    "recap",
+    "help",
+    "customize",
+    "save-brain",
+    "review",
+    "hkc-update",
+    "cloudflare-tunnel"
+  ],
+  "skills": {
+    "intent_skills": [
+      "product-planner",
+      "feature-implementer",
+      "bug-fixer",
+      "progress-recap",
+      "next-step-advisor",
+      "release-reviewer"
+    ],
+    "helper_skills": [
+      "hkc-session-restore",
+      "hkc-auto-save",
+      "hkc-adaptive-language",
+      "hkc-error-translator",
+      "hkc-context-help",
+      "hkc-onboarding",
+      "hkc-workflow-router"
+    ]
+  },
+  "notes": [
+    "Merged from hkc-nontech-bundle-v2 (6 intent skills) + hkc-full-upgrade-pack (21 workflows + 7 helper skills).",
+    "Keeps full workflow coverage from hkc-style command flow.",
+    "Adds a workflow router for natural-language-first use.",
+    "Uses Vietnamese for user-facing guidance and English for internal technical instructions."
+  ]
+}
